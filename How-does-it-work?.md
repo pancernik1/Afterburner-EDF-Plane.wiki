@@ -1,5 +1,5 @@
 # Afterburner
-### The "afterburner" will be simply injecting butane to the EDF's exhaust and using an electric arc generator to light it on fire.
+The "afterburner" will be simply injecting butane to the EDF's exhaust and using an electric arc generator to light it on fire.
 
 *Photos of the exhaust's cross-section here* 
 
